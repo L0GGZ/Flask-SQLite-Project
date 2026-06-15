@@ -82,3 +82,114 @@ body {
 .content p {
     color: #94a3b8;
 }
+
+/* --- Form Layout Styling --- */
+
+/* Centers the form box vertically and horizontally on the page */
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 100px); /* Adjusts for fixed navbar height */
+}
+
+/* The structural card for the form */
+.form-container {
+    background-color: #1e293b; /* Matches navbar panel color */
+    border: 1px solid #334155;
+    padding: 40px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    text-align: left; /* Aligns labels cleanly to the left inside the centered card */
+}
+
+.form-container h2 {
+    font-size: 1.8rem;
+    margin-bottom: 6px;
+    color: #f8fafc;
+}
+
+.form-subtitle {
+    color: #94a3b8;
+    font-size: 0.95rem;
+    margin-bottom: 28px;
+}
+
+/* Individual form row positioning */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #94a3b8;
+}
+
+/* Styling the actual input boxes */
+.form-group input {
+    width: 100%;
+    padding: 12px 16px;
+    background-color: #0f172a; /* Dark background inside input fields */
+    border: 1px solid #334155;
+    border-radius: 6px;
+    color: #f8fafc;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+/* Highlighting field borders on click/focus */
+.form-group input:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.15);
+}
+
+/* Big submission action button */
+.btn-submit {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(to right, #38bdf8, #6366f1);
+    color: #0f172a;
+    font-size: 1rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: transform 0.15s ease, opacity 0.2s ease;
+    margin-top: 10px;
+}
+
+.btn-submit:hover {
+    transform: translateY(-1px);
+    opacity: 0.95;
+}
+
+.btn-submit:active {
+    transform: translateY(1px);
+}
+
+/* Footnotes to toggle between log in and register links */
+.form-footer {
+    text-align: center;
+    margin-top: 24px;
+    font-size: 0.9rem;
+    color: #94a3b8;
+}
+
+.form-footer a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.form-footer a:hover {
+    text-decoration: underline;
+}

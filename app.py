@@ -18,3 +18,9 @@ def register_page():  # put application's code here
 
 if __name__ == '__main__':
     app.run()
+
+#{% extends "base.html" %}
+
+#{% block content %}
+#    <h1>Login Page</h1>
+#{% endblock %}
