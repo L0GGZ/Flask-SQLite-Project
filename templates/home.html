@@ -1,5 +1,26 @@
-{% extends "base.html" %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
 
-{% block content %}
-    <h1>Home Page</h1>
-{% endblock %}
+    <header class="navbar">
+        <div class="nav-logo">My Website</div>
+        <nav class="nav-links">
+            <a href="{{ url_for('home_page') }}" class="nav-box active">Home</a>
+            <a href="{{ url_for('login_page') }}" class="nav-box">Login</a>
+            <a href="{{ url_for('register_page') }}" class="nav-box">Register</a>
+        </nav>
+    </header>
+
+    <main class="content">
+        <h1>Welcome to the Home Page</h1>
+        <p>This is your main content section below the top navigation bar.</p>
+    </main>
+
+</body>
+</html>
