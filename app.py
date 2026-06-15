@@ -24,3 +24,4 @@ if __name__ == '__main__':
 #{% block content %}
 #    <h1>Login Page</h1>
 #{% endblock %}
+
